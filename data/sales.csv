@@ -1,0 +1,11 @@
+date,city,category,product,qty,price,payment
+2026-01-02,Warszawa,Kawa,Espresso,3,12.0,card
+2026-01-02,Warszawa,Kawa,Latte,2,16.0,cash
+2026-01-03,Kraków,Herbata,Earl Grey,1,11.0,card
+2026-01-03,Gdańsk,Kawa,Cappuccino,2,15.0,card
+2026-01-04,Kraków,Ciasto,Sernik,1,18.0,cash
+2026-01-04,Warszawa,Ciasto,Brownie,2,14.0,card
+2026-01-05,Gdańsk,Herbata,Matcha,1,19.0,card
+2026-01-05,Warszawa,Kawa,Latte,1,16.0,card
+2026-01-06,Kraków,Kawa,Espresso,2,12.0,cash
+2026-01-06,Gdańsk,Ciasto,Sernik,1,18.0,card
